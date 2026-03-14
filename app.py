@@ -1,6 +1,5 @@
-#first python code in git
-
-print("hi from vscode to commit in git")
+#deleted first commit
+print("it me")
 
 #add loop and try to commit
 for i in range(1,12):
